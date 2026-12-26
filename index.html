@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>muxle : assistance et confidentialité</title>
+<meta name="description" content="Aide, contact et politique de confidentialité de l'app muxle.">
+<style>
+  :root { color-scheme: light dark; --fond: #F2F7F4; --carte: #fff; --texte: #10241C; --doux: #4A5F56; --trait: #D5E2DB; --logo: #10241C; }
+  @media (prefers-color-scheme: dark) { :root { --fond: #000; --carte: #1C1C1E; --texte: #F2F7F4; --doux: #A9B8B1; --trait: #3A3A3C; --logo: #6FE3B8; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte); font: 17px/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+  main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { display: flex; align-items: center; gap: .75rem; padding-top: 2.5rem; }
+  header svg { width: 48px; height: 48px; }
+  h1 { font-size: 2rem; margin: 0; }
+  h2 { font-size: 1.6rem; line-height: 1.25; margin: 3rem 0 .75rem; }
+  h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+  a { color: inherit; text-underline-offset: 3px; }
+  nav { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  .contact { display: inline-block; background: #6FE3B8; color: #000; padding: .7rem 1.2rem; border-radius: 12px; font-weight: 600; text-decoration: none; }
+  table { width: 100%; border-collapse: collapse; background: var(--carte); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: .7rem .9rem; border-bottom: 1px solid var(--trait); width: 50%; }
+  tr:last-child td { border-bottom: 0; }
+  li { margin: .3rem 0; }
+  mark { background: #FFD54A; color: #000; }
+  footer { color: var(--doux); padding-top: 3rem; padding-bottom: 3rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+<header><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNzBiZTI3MS02MzdmLTQ3Y2QtYTBjZC1kZDRhZWIzZTQ2YTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGxoGFHAIfsyDO2HqISJ+UcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0OGQyMTJmOS1iY2FkLTQxMjYtYmY4Ni01Yjk5YWZhODhmZjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoZ1giUr1xe0F8VYSUzY4gJAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggxDg/08pAmW/3KJK5ipVxhUeW50s2aMVgsE2lq+2h2jGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBLjZx80i/M6chfqZ7DJEk4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCAJSPkkfOoGxsueKeEstszPecd5iPYRh4skawMokqiCKGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBiWZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE3MGJlMjcxLTYzN2YtNDdjZC1hMGNkLWRkNGFlYjNlNDZhMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc1YTViOWNmLTc0ZjctNGY1MC1hZjYxLTVlMDJmYWVkNmRlMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDEOD/TykCZb/cokrmKlXGFR5bnSzZoxWCwTaWr7aHaMaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggGiunX+VBpX/z/L4BI1NK/OjTLXU/nRTrefUMVL9ThISiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggnkmkSywQOq/ILuwZc0GCRoHqRcnwlS+KaAb83NB0UQx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJmodRdhjo0VZwo2wUB9nWofcPR57BrNz49+6kix54YoiwsjCNYUBxV5x8MF1my7ex7AjC0DPlbEbL/JIe3lDGs=</c2pa:manifest></metadata><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><path d="M19 52 C14 28 26 11 50 11 C74 11 86 28 81 52 Z" fill="#fff"></path><path d="M30 47 C28 31 37 22 50 22 C63 22 72 31 70 47 Z" fill="#000"></path><path d="M11 64 C11 46 29 38 50 38 C71 38 89 46 89 64 C89 77 83 85 77 89 H23 C17 85 11 77 11 64Z" fill="#fff"></path><circle cx="39" cy="61" r="4.8" fill="#000"></circle><path d="M56 62 Q61 56 66 62" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round"></path><path d="M38 72 Q50 81 62 72" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round"></path></mask><rect width="100" height="100" fill="var(--logo)" mask="url(#m)"></rect></svg><h1>muxle</h1></header>
+<main>
+<nav aria-label="Sections"><a href="#assistance">Assistance</a><a href="#confidentialite">Confidentialité</a></nav>
+
+<h2 id="assistance">Assistance</h2>
+<p>Une question, un problème ou une idée ? Écris-nous, avec ton modèle d'iPhone et la version de muxle (Réglages › À propos). Une capture d'écran aide beaucoup, mais évite d'envoyer des informations de santé.</p>
+<p><a class="contact" href="mailto:muxle@proton.me">muxle@proton.me</a></p>
+<h3>Sauvegarder mes séances</h3>
+<p>Dans muxle : Réglages › Mes données. Tu peux exporter tes séances (CSV) et tes favorites (.muxle).</p>
+<h3>Le cœur et les calories restent vides</h3>
+<p>Sur ton iPhone : Réglages › Santé › Accès aux données et appareils › muxle, puis autorise la lecture.</p>
+<h3>La fin du repos n'est pas signalée</h3>
+<p>Vérifie que les notifications de muxle sont autorisées dans les réglages de ton iPhone.</p>
+<h3>Effacer mes données</h3>
+<p>Supprime muxle de ton iPhone. Les séances déjà enregistrées dans Santé se suppriment dans l'app Santé.</p>
+<p><strong>muxle n'est pas un service d'urgence.</strong> En cas de malaise ou de danger, appelle le 112 en Europe ou le 911 au Canada.</p>
+
+<h2 id="confidentialite">Politique de confidentialité</h2>
+<p><strong>Dernière mise à jour : 26 décembre 2026</strong></p>
+<h3>En bref</h3>
+<ul><li>muxle n'a ni compte, ni serveur, ni publicité, ni outil de suivi.</li><li>Tes données restent sur ton iPhone et ton Apple Watch. L'éditeur de muxle ne les reçoit pas et ne peut pas les consulter.</li><li>Le coach (Apple Intelligence) fonctionne sur ton iPhone.</li><li>Rien n'est vendu ni partagé. C'est toi qui décides d'exporter ou de partager un fichier.</li></ul>
+<h3>Qui édite muxle</h3>
+<p>muxle est éditée par Julien Bonvalot (France), responsable des données, sous le nom d'usage MuxleCorp. Pour toute question : <a href="mailto:muxle@proton.me">muxle@proton.me</a>.</p>
+<h3>Les données utilisées par l'app</h3>
+<p>Toutes ces données sont enregistrées sur ton appareil et servent uniquement au fonctionnement de muxle.</p>
+<table><thead><tr><th scope="col">Données</th><th scope="col">À quoi elles servent</th></tr></thead><tbody><tr><td>Séances, séries, charges, favorites, machines et leurs photos</td><td>Tenir ton carnet, calculer tes records et ta progression</td></tr><tr><td>Profil : prénom, objectif, niveau, jours et durée d'entraînement, lieu, matériel</td><td>Adapter les programmes et les rappels</td></tr><tr><td>Ce que tu écris dans ta fiche, dans ton objectif et dans le ressenti d'un exercice</td><td>Adapter les conseils</td></tr><tr><td>Forme, effort, motivation, sommeil déclaré, pauses et absences</td><td>Adapter les bilans, les rappels et la charge d'entraînement</td></tr><tr><td>Avis 👍 / 👎 sur le coach et réglages</td><td>Ajuster les messages, garder tes préférences</td></tr></tbody></table>
+<p>Quand tu réponds à un message du coach, ta phrase sert à comprendre ta réponse et n'est pas enregistrée. muxle garde seulement la raison (vacances, fatigue…) et les dates.</p>
+<h3>Les données de santé</h3>
+<p>Elles sont facultatives. muxle te les demande dans des écrans séparés, et tu peux t'en servir sans les donner.</p>
+<p><strong>Ce que tu saisis :</strong> année de naissance, taille, sexe, poids, poids cible, blessures, réponses au questionnaire de santé (dont grossesse et accouchement récent, traitements), mensurations.</p>
+<p><strong>Ce que muxle lit dans l'app Santé, avec ton autorisation :</strong></p>
+<ul><li>ton poids, pour les exercices au poids du corps ;</li><li>ta fréquence cardiaque et tes calories actives pendant la séance, sur l'Apple Watch ;</li><li>tes entraînements, pour ne pas les enregistrer deux fois et tenir compte de tes autres activités ;</li><li>ton sommeil, ta variabilité cardiaque et ta fréquence cardiaque au repos, seulement si tu actives « Forme du jour ».</li></ul>
+<p><strong>Ce que muxle enregistre dans l'app Santé, avec ton autorisation :</strong></p>
+<ul><li>tes séances de musculation ;</li><li>ton tour de taille, ton poids et ta masse grasse estimée, seulement si tu actives cette option.</li></ul>
+<p>Ces données ne servent jamais à la publicité, au marketing ou à la recherche, et ne sont transmises à personne. Tu peux changer les autorisations à tout moment dans Réglages › Santé › Accès aux données et appareils › muxle.</p>
+<p>muxle est une app de bien-être. Elle ne pose pas de diagnostic et ne remplace pas un médecin.</p>
+<h3>Le coach et l'intelligence artificielle</h3>
+<p>Les phrases du coach sont écrites par le modèle d'Apple Intelligence installé sur ton iPhone. Il reçoit des faits préparés par muxle, par exemple ton prénom, ton objectif, ton niveau, tes dernières séances, et la forme, la fatigue ou les douleurs que tu as signalées. Il lit aussi certaines phrases que tu écris, pour les comprendre. Il ne reçoit ni tes réponses au questionnaire de santé, ni tes mensurations.</p>
+<p>Sans Apple Intelligence, muxle affiche des phrases préparées à l'avance.</p>
+<h3>Appareil photo, photos et notifications</h3>
+<ul><li>L'appareil photo et la photothèque servent seulement à ajouter la photo d'une machine, quand tu le demandes.</li><li>Les notifications (fin de repos, rappels, messages du coach) sont créées par ton iPhone, sans serveur.</li></ul>
+<h3>Les services d'Apple</h3>
+<p>Certaines fonctions de ton appareil dépendent d'Apple et de ses propres règles de confidentialité :</p>
+<ul><li><strong>Siri et la dictée</strong>, si tu les utilises avec muxle ;</li><li><strong>la sauvegarde de ton iPhone</strong>, sur iCloud ou sur un ordinateur, qui peut contenir les données de muxle ;</li><li><strong>l'App Store et TestFlight</strong> : si tu testes une version bêta, Apple peut transmettre à l'éditeur des rapports de plantage, des informations d'utilisation et les commentaires que tu envoies.</li></ul>
+<p>Voir la <a href="https://www.apple.com/fr/legal/privacy/">politique de confidentialité d'Apple</a>.</p>
+<h3>Ce que tu choisis de partager</h3>
+<p>Tu peux exporter tes séances et tes mensurations (CSV), tes favorites (.muxle) et une fiche pour ton médecin (PDF). Ces fichiers vont seulement là où tu les envoies. L'export des séances et la fiche peuvent contenir des informations personnelles : choisis bien le destinataire.</p>
+<p>Les liens vers des sources scientifiques s'ouvrent dans ton navigateur et suivent les règles du site visité. La page web de muxle est hébergée par GitHub, qui enregistre l'adresse IP des visiteurs pour des raisons de sécurité (<a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">règles de GitHub</a>). muxle n'y ajoute ni cookie ni mesure d'audience.</p>
+<h3>Durée de conservation et suppression</h3>
+<p>Tes données restent sur ton appareil tant que tu ne les supprimes pas. Tu peux :</p>
+<ul><li>effacer séparément tes données de santé, tes mensurations, ta fiche, ton objectif, l'historique de tes pauses et tes avis, depuis l'app ;</li><li>retirer ton accord pour les données de santé de ton profil, ce qui les efface ;</li><li>supprimer muxle, ce qui efface toutes ses données de l'iPhone.</li></ul>
+<p>Supprimer muxle n'efface pas les séances et mesures déjà enregistrées dans l'app Santé, les fichiers que tu as exportés, ni tes anciennes sauvegardes. Tu peux les supprimer dans Santé, dans Fichiers et dans les réglages de sauvegarde.</p>
+<h3>Tes droits</h3>
+<p>Tu gardes la main sur tes données : tu peux les consulter, les corriger, les exporter et les effacer dans l'app. L'éditeur n'y ayant pas accès, il ne peut pas le faire à ta place.</p>
+<p>Si tu écris à l'éditeur, ton adresse et ton message servent seulement à te répondre et sont conservés 12 mois au plus. Tu peux demander à les consulter, les corriger ou les supprimer. En France, tu peux aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+<h3>Âge minimum</h3>
+<p>muxle est réservée aux personnes de 16 ans et plus.</p>
+<h3>Modifications</h3>
+<p>Si muxle commence à utiliser tes données autrement, par exemple avec une synchronisation, cette page sera mise à jour avant, et l'app te préviendra si le changement est important.</p>
+</main>
+<footer>muxle, éditée par Julien Bonvalot (MuxleCorp), France</footer>
+</body>
+</html>
